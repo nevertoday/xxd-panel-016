@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 016｜Kinetic Woodblock Print: compresses what truly happens in a photo into one small, restrained visual anchor in wide paper space surrounded by a single field of motion — falling, rising, flowing, radiating or rippling — drawn with many fine lines, broken trails, coarse halftone dots and grain that are densest near the subject and break up into the empty space, in a strict two-to-three colour print of one vivid main colour from the photo, warm white or ivory paper and a little black, with screenprint and Risograph grain, uneven ink and slight misregistration, plus a very short title and two to four tiny groups of notes or numbers that follow the motion. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-016 or asks for kinetic minimal prints, Risograph motion posters or tiny-subject surreal screenprints from a photo.",
-  "short_description": "动势版画：把照片压缩成一个极小锚点和一场由细线、网点组成的运动",
+  "short_description": "墨点卷风浪·单色丝网印刷·气象观测图：把照片压缩成一个极小锚点和一场由细线、网点组成的运动",
   "zh-CN": {
-    "name": "动势版画",
+    "name": "墨点卷风浪·单色丝网印刷·气象观测图",
+    "old_name": "动势版画",
+    "open": "一个孤零零的轮廓，四周绕着一圈圈单色的点子和细线：有的像风，有的像水波，有的干脆绕成了轨道。越往外越碎，最后化进纸里。",
+    "points": [
+      {
+        "title": "涟漪兜一圈又落回小马",
+        "text": "水边吃草的马那张，马缩成一小点实心蓝影，脚下几道短蓝线当倒影。右下那团密蓝网点最先抢眼，可一圈圈涟漪全围着马转，视线顺着弧线往里绕，最后还是落回这匹小马身上。",
+        "sample": "sample-01.jpg"
+      },
+      {
+        "title": "放着满屏黄花偏画俩小人",
+        "text": "青海湖满屏黄花那张，前景的明黄花海一朵不画，偏把远在岸边的两个小人拎出来，蓝湖卷成右侧大片颗粒浪。看完下半张再抬头翻原图，才在花缝里找到这俩差点错过的人。",
+        "sample": "sample-04.jpg"
+      }
+    ],
+    "trick": "主角缩得这么小，大片白纸靠什么撑？给它一种动势，而且只给一种：风、水波或者轨道。用单色的粗网点和细线把它画出来，近处密，外围碎进纸里，不用渐变。眼睛顺着点子转一圈，自然回到主角身上。",
+    "trick_prompt": "米白纸底单色粗网点版画，主体缩小为剪影置于大留白中，用断裂细线和粗颗粒画出一种由密到疏消散的波纹或气流，不用渐变，边角配档案小字。",
+    "when": "空旷风景里有小主角的照片：草原的马、山坡的骑手、雪山下的蒙古包；神情鲜明的人物半身照也行。",
     "tagline": "把照片里真正发生的事，压缩成一个极小的主体和围绕它的一场运动。",
     "look": "主体只留最关键的轮廓和姿态，通常很小，放在大片留白里；照片里的动作、方向或光影变成围绕它的一个动态场，只选一种运动：下坠、上升、朝一个方向流动、由核心向外扩散，或者一圈圈波纹回响。动态场由大量细线、断裂轨迹、粗网点和颗粒组成，靠近主体最密，向边缘渐渐稀疏、破碎，消失在留白里。颜色是严格的两到三色：从照片里提一个最有精气神的主色，配暖白或象牙纸色和少量黑，带丝网、Risograph 的粗颗粒、不均匀油墨和轻微套印偏差。文字是一个极短标题加两到四组微型注释，沿运动轨迹、地平线或主体轴线排列。",
     "traits": [
