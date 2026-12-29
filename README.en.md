@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 016｜Kinetic Woodblock Print
+# XXD Panel 016｜Swirling Ink Dots · Monochrome Screenprint · Weather Chart
 
 **Compresses what really happens in a photo into one tiny subject and a single field of motion around it.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+A lone silhouette sits inside rings of monochrome dots and fine lines: some look like wind, some like ripples, and some simply loop into orbits. Further out, they break apart and fade into the paper.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><a href="https://x.com/xiaoxiaodong01/status/2090127008349163643"><img src="./assets/examples/sample-01.jpg" alt="Ripples circle back to the small horse"></a><br><strong>Ripples circle back to the small horse</strong><br>In the poster of the horse grazing by the water, the horse shrinks to a tiny solid blue silhouette, with a few short blue lines beneath it for a reflection. A dense patch of blue halftone dots at the bottom right grabs your attention first. Still, every ring of ripples circles the horse, drawing your eye inwards along the arcs until it lands back on that small horse.</td>
+    <td valign="top" width="50%"><a href="https://x.com/xiaoxiaodong01/status/2090127008349163643"><img src="./assets/examples/sample-04.jpg" alt="Skipping the yellow flowers for two tiny figures"></a><br><strong>Skipping the yellow flowers for two tiny figures</strong><br>In the Qinghai Lake poster, where the photo is packed with yellow flowers, not a single bright bloom in the foreground gets drawn. Instead, the lower half singles out two tiny figures far off on the shore and curls the blue lake into a broad grainy wave on the right. Only when you look back up at the photo do you finally spot those two people, easy to miss at first glance, in the gaps between the flowers.</td>
+  </tr>
+</table>
+
+**Steal this trick:** When the subject shrinks this small, what anchors all that blank paper? Give it one kind of motion, and only one: wind, ripples, or an orbit. Draw it in monochrome using rough halftone dots and fine lines, dense near the centre and breaking up into the paper towards the edges, with no gradients. Your eye follows the dots around in a loop and naturally lands back on the subject.
+
+Copy this line:
+
+> Monochrome screenprint with rough halftone dots on off-white paper, the subject scaled down to a silhouette inside vast negative space, broken fine lines and coarse grain tracing a single pattern of ripples or airflow that thins out from dense to sparse, no gradients, small archival text in the corners.
+
+**When to use it:** Photos of open landscapes with a small subject: a horse on grassland, a rider on a hillside, or a yurt beneath snowy mountains. Half-length portraits with a clear expression work too.
+
+**Formerly:** Kinetic Woodblock Print<br>**Keywords:** Single subject · Single motion · Vast air · Relationship · Minimal
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 016 prompt.
 
-- **What it looks like:** The subject keeps only its key outline and pose, usually small and set in wide empty paper; the action, direction or light in the photo becomes one field of motion around it, chosen from a single kind of movement: falling, rising, flowing one way, spreading out from the centre, or rippling like an echo. The field is made of many fine lines, broken trails, coarse halftone dots and grain, densest next to the subject and thinning, breaking up and vanishing into the whitespace toward the edges. Colour is a strict two or three: one spirited main colour from the photo, warm white or ivory paper and a little black, with the coarse grain of screenprint and Risograph, uneven ink and slight misregistration. Text is a very short title and two to four tiny groups of notes that run along the motion, the horizon or the subject's axis.
-- **Keywords:** Single subject · Single motion · Vast air · Relationship · Minimal
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 016｜Kinetic Woodblock Print: compresses what truly happens in a photo into one small, restrained visual anchor in wide paper space surrounded by a single field of motion — falling, rising, flowing, radiating or rippling — drawn with many fine lines, broken trails, coarse halftone dots and grain that are densest near the subject and break up into the empty space, in a strict two-to-three colour print of one vivid main colour from the photo, warm white or ivory paper and a little black, with screenprint and Risograph grain, uneven ink and slight misregistration, plus a very short title and two to four tiny groups of notes or numbers that follow the motion. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-016 or asks for kinetic minimal prints, Risograph motion posters or tiny-subject surreal screenprints from a photo.",
+  "skill_description": "XXD Panel 016｜Swirling Ink Dots · Monochrome Screenprint · Weather Chart: compresses what truly happens in a photo into one small, restrained visual anchor in wide paper space surrounded by a single field of motion — falling, rising, flowing, radiating or rippling — drawn with many fine lines, broken trails, coarse halftone dots and grain that are densest near the subject and break up into the empty space, in a strict two-to-three colour print of one vivid main colour from the photo, warm white or ivory paper and a little black, with screenprint and Risograph grain, uneven ink and slight misregistration, plus a very short title and two to four tiny groups of notes or numbers that follow the motion. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-016 or asks for kinetic minimal prints, Risograph motion posters or tiny-subject surreal screenprints from a photo.",
   "short_description": "墨点卷风浪·单色丝网印刷·气象观测图：把照片压缩成一个极小锚点和一场由细线、网点组成的运动",
   "zh-CN": {
     "name": "墨点卷风浪·单色丝网印刷·气象观测图",
@@ -41,7 +41,24 @@
     ]
   },
   "en": {
-    "name": "Kinetic Woodblock Print",
+    "name": "Swirling Ink Dots · Monochrome Screenprint · Weather Chart",
+    "old_name": "Kinetic Woodblock Print",
+    "open": "A lone silhouette sits inside rings of monochrome dots and fine lines: some look like wind, some like ripples, and some simply loop into orbits. Further out, they break apart and fade into the paper.",
+    "points": [
+      {
+        "title": "Ripples circle back to the small horse",
+        "text": "In the poster of the horse grazing by the water, the horse shrinks to a tiny solid blue silhouette, with a few short blue lines beneath it for a reflection. A dense patch of blue halftone dots at the bottom right grabs your attention first. Still, every ring of ripples circles the horse, drawing your eye inwards along the arcs until it lands back on that small horse.",
+        "sample": "sample-01.jpg"
+      },
+      {
+        "title": "Skipping the yellow flowers for two tiny figures",
+        "text": "In the Qinghai Lake poster, where the photo is packed with yellow flowers, not a single bright bloom in the foreground gets drawn. Instead, the lower half singles out two tiny figures far off on the shore and curls the blue lake into a broad grainy wave on the right. Only when you look back up at the photo do you finally spot those two people, easy to miss at first glance, in the gaps between the flowers.",
+        "sample": "sample-04.jpg"
+      }
+    ],
+    "trick": "When the subject shrinks this small, what anchors all that blank paper? Give it one kind of motion, and only one: wind, ripples, or an orbit. Draw it in monochrome using rough halftone dots and fine lines, dense near the centre and breaking up into the paper towards the edges, with no gradients. Your eye follows the dots around in a loop and naturally lands back on the subject.",
+    "trick_prompt": "Monochrome screenprint with rough halftone dots on off-white paper, the subject scaled down to a silhouette inside vast negative space, broken fine lines and coarse grain tracing a single pattern of ripples or airflow that thins out from dense to sparse, no gradients, small archival text in the corners.",
+    "when": "Photos of open landscapes with a small subject: a horse on grassland, a rider on a hillside, or a yurt beneath snowy mountains. Half-length portraits with a clear expression work too.",
     "tagline": "Compresses what really happens in a photo into one tiny subject and a single field of motion around it.",
     "look": "The subject keeps only its key outline and pose, usually small and set in wide empty paper; the action, direction or light in the photo becomes one field of motion around it, chosen from a single kind of movement: falling, rising, flowing one way, spreading out from the centre, or rippling like an echo. The field is made of many fine lines, broken trails, coarse halftone dots and grain, densest next to the subject and thinning, breaking up and vanishing into the whitespace toward the edges. Colour is a strict two or three: one spirited main colour from the photo, warm white or ivory paper and a little black, with the coarse grain of screenprint and Risograph, uneven ink and slight misregistration. Text is a very short title and two to four tiny groups of notes that run along the motion, the horizon or the subject's axis.",
     "traits": [
@@ -63,14 +80,31 @@
     ]
   },
   "ja": {
-    "name": "動勢の版画",
-    "tagline": "写真の中で本当に起きていることを、ごく小さな主役と、そのまわりの一つの動きにまとめます。",
+    "name": "うねるインク粒・単色シルクスクリーン・気象観測図",
+    "old_name": "動勢の版画",
+    "open": "ぽつんと置かれた1つの輪郭のまわりに、単色の点と細線が幾重にもめぐります。風に見えるものもあれば、波に見えるもの、なかには軌道のように回るものもあって、外側へ向かうほど砕けて紙になじんでいきます。",
+    "points": [
+      {
+        "title": "1周めぐって馬に戻る波紋",
+        "text": "水辺で草をはむ馬の1枚では、馬は小さな青いベタ塗りのシルエットになり、足元の数本の短い青い線が映り込みになります。まず目を引くのは、右下にぎゅっと集まった青い網点のかたまりです。けれど幾重もの波紋がどれも馬を囲んで回っているため、視線が弧をたどって内側へ入り、最後はやはりこの小さな馬へ落ち着きます。",
+        "sample": "sample-01.jpg"
+      },
+      {
+        "title": "一面の黄色い花をよそに、小さな2人",
+        "text": "画面いっぱいに黄色い花が咲く青海湖の1枚では、手前の鮮やかな花を1輪も描かず、あえて遠くの岸辺にいる小さな2人だけを取り出しています。青い湖は、右側へ大きく巻き上がる粒子の波になりました。下半分を見てから上の写真を見返すと、花のすき間に、うっかり見落としそうだったこの2人がようやく見つかります。",
+        "sample": "sample-04.jpg"
+      }
+    ],
+    "trick": "主役がこんなに小さいと、広い余白は何で持たせればいいのでしょうか。答えはシンプルで、動きを1つだけ与えることです。風、波紋、軌道、どれでもいいのですが1種類に絞ります。単色シルクスクリーンの粗い網点と細線で描き、近くは密に、外側は紙の中へ崩して散らします。グラデーションは使いません。すると視線が点をたどって1周し、自然と主役へ戻ってきます。",
+    "trick_prompt": "アイボリーの紙地、単色シルクスクリーンの粗い網点版画。被写体を小さなシルエットに縮めて広い余白の中に置き、途切れた細線と粗い粒子で、密から疎へ崩れて消えていく波紋または気流を1種類だけ描く。グラデーションなし。隅にアーカイブ風の小さな文字を添える。",
+    "when": "開けた風景の中に小さな主役がいる写真に向いています。たとえば草原の馬、山の斜面を行く馬上の人、雪山の下のゲルなどです。表情がはっきりした人物の上半身の写真でも使えます。",
+    "tagline": "写真の中で本当に起きていることを、ごく小さな主役と、そのまわりをめぐる1つの動きに凝縮します。",
     "look": "主役は要となる輪郭と姿勢だけを残し、たいていは小さく、広い余白に置きます。写真の動き、方向、光は、そのまわりの一つの動きの場になり、動きは一種類だけを選びます。落ちる、のぼる、一方向に流れる、中心から外へ広がる、波紋のようにこだまする、のいずれかです。場はたくさんの細い線、途切れた軌跡、粗い網点、粒子でできていて、主役の近くがいちばん密で、縁へ向かうほどまばらに砕け、余白に消えていきます。色は厳密に二〜三色で、写真からいちばん生気のある主色を一つ取り、温かい白やアイボリーの紙色と少しの黒を合わせ、シルクスクリーンやリソグラフの粗い粒子、むらのあるインク、わずかな版ずれを残します。文字はごく短いタイトルと、二〜四組の小さな注記で、動きの軌跡、地平線、主役の軸に沿って並べます。",
     "traits": [
-      "一つの主役",
-      "一つの動き",
-      "広大な空気感",
-      "関係",
+      "1つの主役",
+      "1つの動き",
+      "広大な余白",
+      "関係性",
       "ミニマル"
     ],
     "good": [
@@ -85,14 +119,31 @@
     ]
   },
   "ko": {
-    "name": "운동감 판화",
-    "tagline": "사진에서 실제로 일어나는 일을 아주 작은 주인공 하나와 그를 둘러싼 하나의 움직임으로 압축합니다.",
+    "name": "파도치는 잉크 점 · 단색 실크스크린 · 기상 관측도",
+    "old_name": "운동감 판화",
+    "open": "홀로 남은 윤곽 주변으로 단색 점과 가는 선이 겹겹이 도는데, 바람이나 물결 같기도 하고 아예 궤도처럼 감겨 있기도 해요. 바깥으로 갈수록 점점 흩어지고 부서지다 결국 종이 속으로 스며들어요.",
+    "points": [
+      {
+        "title": "한 바퀴 돈 물결이 다시 말에게",
+        "text": "물가에서 풀을 뜯는 말 사진이에요. 아래 그림에서 말은 자그마한 파란 단색 실루엣으로 줄어들었고, 발밑의 짧은 파란 선 몇 줄이 물그림자를 대신해요. 오른쪽 아래에 빽빽하게 뭉친 파란 망점이 가장 먼저 눈에 띄지만, 겹겹의 물결이 모두 말을 감싸고 돌아 시선이 곡선을 타고 안쪽으로 들어가다 보면 결국 이 작은 말에게 다시 닿아요.",
+        "sample": "sample-01.jpg"
+      },
+      {
+        "title": "노란 꽃은 두고 작은 두 사람만",
+        "text": "화면 가득 노란 꽃이 핀 칭하이호 사진이에요. 아래 그림에선 앞쪽을 채운 선명한 노란 꽃을 단 한 송이도 그리지 않고, 멀리 물가에 선 작은 두 사람만 콕 집어 옮겼어요. 파란 호수는 오른쪽을 크게 감도는 입자 파도로 말아 올렸고요. 아래 그림을 보고 다시 위 사진을 보면, 꽃 사이 틈에서 하마터면 놓칠 뻔한 이 두 사람이 그제야 눈에 들어와요.",
+        "sample": "sample-04.jpg"
+      }
+    ],
+    "trick": "주인공을 이렇게 작게 줄여 놓으면, 넓은 흰 종이를 무엇으로 잡아 줄까요? 움직임 하나만, 딱 하나만 주는 거예요. 바람이든 물결이든 궤도든 상관없어요. 단색 실크스크린의 거친 망점과 가는 선으로 그리되, 짙게 모인 부분은 촘촘하고 바깥쪽은 종이 속으로 흩어지게 만들고 그라데이션은 쓰지 않아요. 그러면 시선이 점을 따라 한 바퀴 돌다가 자연스럽게 주인공에게 되돌아와요.",
+    "trick_prompt": "미색 종이 바탕의 단색 실크스크린 거친 망점 판화, 주 피사체를 작은 실루엣으로 줄여 넓은 여백에 배치, 끊어진 가는 선과 거친 입자로 촘촘한 곳에서 성기게 흩어지며 사라지는 물결이나 기류 한 가지 표현, 그라데이션 없음, 모서리에 작은 아카이브 문구 배치",
+    "when": "탁 트인 풍경 속에 작은 주인공이 있는 사진에 잘 어울려요. 초원의 말, 언덕 위 기수, 설산 아래 게르 같은 장면이 좋고, 표정이 또렷한 인물 반신 사진도 괜찮아요.",
+    "tagline": "사진 속에서 실제로 벌어지는 일을 아주 작은 주인공 하나와 주변을 감싸는 움직임 하나로 압축합니다.",
     "look": "주인공은 핵심 윤곽과 자세만 남기고 대개 작게, 넓은 여백 속에 둡니다. 사진 속 동작, 방향, 빛은 그를 둘러싼 하나의 운동장이 되며, 움직임은 한 가지만 고릅니다. 떨어지기, 솟아오르기, 한 방향으로 흐르기, 중심에서 바깥으로 퍼지기, 물결처럼 울리기 중 하나입니다. 이 장은 많은 가는 선, 끊긴 궤적, 거친 망점, 입자로 이루어지며, 주인공 가까이가 가장 촘촘하고 가장자리로 갈수록 성기게 부서져 여백 속으로 사라집니다. 색은 엄격하게 두세 가지로, 사진에서 가장 생기 있는 주색 하나에 따뜻한 흰색이나 아이보리 종이색, 약간의 검정을 더하고, 실크스크린과 리소그래프의 거친 입자, 고르지 않은 잉크, 약간의 판 어긋남을 남깁니다. 글자는 아주 짧은 제목과 작은 메모 두세 묶음에서 네 묶음으로, 움직임의 궤적, 지평선, 주인공의 축을 따라 놓입니다.",
     "traits": [
-      "단일 주인공",
-      "단일 움직임",
-      "거대한 공기감",
-      "관계",
+      "단일 피사체",
+      "하나의 움직임",
+      "탁 트인 공간감",
+      "관계성",
       "미니멀"
     ],
     "good": [
@@ -107,15 +158,32 @@
     ]
   },
   "ar": {
-    "name": "مطبوعة خشبية ديناميكية",
-    "tagline": "يختصر ما يحدث فعلاً في الصورة في عنصر صغير جداً وحقل حركة واحد يحيط به.",
+    "name": "دوامة نقاط · طباعة بالشاشة الحريرية بلون واحد · خريطة طقس",
+    "old_name": "مطبوعة خشبية ديناميكية",
+    "open": "محيط شكل وحيد، تدور حوله حلقات من نقاط وخطوط رفيعة بلون واحد: بعضها يبدو كالريح، وبعضها كتموجات الماء، وبعضها يلتفّ على هيئة مدار. كلما ابتعدت الحلقات تفتتت أكثر، حتى تلاشت في الورق.",
+    "points": [
+      {
+        "title": "تموجات تدور وتعود إلى الحصان الصغير",
+        "text": "في صورة الحصان الذي يرعى عند الماء، يُختزل الحصان إلى صورة ظلية زرقاء صغيرة ومصمتة، وتحت قوائمه بضعة خطوط زرقاء قصيرة تمثّل انعكاسه. تخطف النظر أولاً كتلة نقاط الهافتون الزرقاء الكثيفة في أسفل اليمين، لكن حلقات التموجات تدور كلها حول الحصان، فينساق النظر مع الأقواس نحو الداخل، ويعود في النهاية إلى هذا الحصان الصغير.",
+        "sample": "sample-01.jpg"
+      },
+      {
+        "title": "ترك الزهور كلها لرسم شخصين صغيرين",
+        "text": "في صورة بحيرة تشينغهاي، حيث تملأ الزهور الصفراء الزاهية المقدمة، لم تُرسم منها زهرة واحدة. بدلاً من ذلك، أُبرز الشخصان الصغيران البعيدان عند الضفة، والتفّت البحيرة الزرقاء على هيئة موجة كبيرة من الحبيبات في جهة اليمين. بعد النظر إلى النصف السفلي ثم الرجوع إلى الصورة الأصلية في الأعلى، تعثر على هذين الشخصين اللذين كدت تغفل عنهما في الفراغات بين الزهور.",
+        "sample": "sample-04.jpg"
+      }
+    ],
+    "trick": "حين يصغر العنصر الرئيسي إلى هذا الحد، ما الذي يحمل هذه المساحة البيضاء الواسعة من الورق؟ أعطه حركة واحدة فقط: ريحاً، أو تموجات ماء، أو مداراً. ارسمها بنقاط الهافتون الخشنة والخطوط الرفيعة بلون واحد، بحيث تكون كثيفة قربه ثم تتفتت عند الأطراف وتتلاشى في الورق، من دون تدرج لوني. هكذا تدور العين مع النقاط، ثم تعود من تلقاء نفسها إلى العنصر الرئيسي.",
+    "trick_prompt": "طباعة بالشاشة الحريرية بلون واحد وبنقاط هافتون خشنة على خلفية ورقية بلون أبيض عاجي، يُصغّر العنصر الرئيسي إلى صورة ظلية داخل مساحة فارغة شاسعة، وتُستخدم خطوط رفيعة متقطعة وحبيبات خشنة لرسم تموج أو تيار هواء واحد يبدأ كثيفاً ثم يتفرق حتى يتلاشى، من دون تدرج لوني، مع نصوص أرشيفية صغيرة في الزوايا.",
+    "when": "صور المناظر الطبيعية المفتوحة التي تضم موضوعاً صغيراً: حصاناً في سهل عشبي، أو راكباً على سفح جبل، أو خيمة منغولية تحت جبل ثلجي؛ وكذلك الصور النصفية لشخص بتعبير واضح.",
+    "tagline": "يختزل ما يحدث فعلاً في الصورة إلى عنصر رئيسي صغير جداً وحركة واحدة تدور حوله.",
     "look": "لا يبقى من العنصر إلا حدوده الأساسية ووضعيته، ويكون غالباً صغيراً وسط ورق واسع فارغ، وتتحول الحركة أو الاتجاه أو الضوء في الصورة إلى حقل حركة واحد حوله، بنوع واحد من الحركة: سقوط أو صعود أو انسياب في اتجاه واحد أو انتشار من المركز أو تموّجات كالصدى. يتكوّن الحقل من خطوط رفيعة كثيرة ومسارات منقطعة ونقاط شبكية خشنة وحبيبات، أكثف ما تكون قرب العنصر، ثم تتفرق وتتكسر وتتلاشى في الفراغ نحو الأطراف. الألوان اثنان أو ثلاثة بصرامة: لون رئيسي حيوي واحد من الصورة، وورق أبيض دافئ أو عاجي، وقليل من الأسود، مع حبيبات الطباعة الحريرية والريزوغراف الخشنة والحبر غير المتساوي وانزياح طباعي خفيف. النص عنوان قصير جداً ومن مجموعتين إلى أربع مجموعات صغيرة من الملاحظات، تسير مع الحركة أو خط الأفق أو محور العنصر.",
     "traits": [
-      "عنصر واحد",
+      "عنصر رئيسي واحد",
       "حركة واحدة",
-      "هواء شاسع",
-      "علاقة",
-      "بساطة"
+      "مساحة فارغة شاسعة",
+      "علاقة بصرية",
+      "بساطة قصوى"
     ],
     "good": [
       "صور فيها حركة أو اتجاه واضح: شخص يغطس، طائر يُقلع، شخص بمظلة تحت المطر، ورقة تسقط",
